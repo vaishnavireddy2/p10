@@ -1,0 +1,13 @@
+phases:
+  install:
+    runtime-versions:
+      java: corretto21
+
+  build:
+    commands:
+      - echo Build started
+      - mvn clean package
+
+artifacts:
+  files:
+    - target/*.jar
